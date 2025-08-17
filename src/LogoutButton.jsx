@@ -1,6 +1,6 @@
 import { useNavigate } from 'react-router'
 
-export default function LogoutButton({ onLogout }) {
+function LogoutButton({ onLogout }) {
   const navigate = useNavigate()
 
   const handleLogout = () => {
@@ -17,3 +17,5 @@ export default function LogoutButton({ onLogout }) {
     </button>
   )
 }
+
+export default LogoutButton

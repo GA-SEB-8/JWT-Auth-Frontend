@@ -3,7 +3,7 @@ import { useState } from 'react'
 import { useNavigate } from 'react-router'
 import axios from 'axios'
 
-export default function LoginForm({ onLogin }) {
+function LoginForm({ onLogin }) {
   const [username, setUsername] = useState('')
   const [password, setPassword] = useState('')
   const navigate = useNavigate()
@@ -29,15 +29,17 @@ export default function LoginForm({ onLogin }) {
       <input 
         placeholder="Username"
         value={username}
-        onChange={e => setUsername(e.target.value)}
+        onChange={event => setUsername(event.target.value)}
       />
       <input 
         placeholder="Password"
         type="password"
         value={password}
-        onChange={e => setPassword(e.target.value)}
+        onChange={event => setPassword(event.target.value)}
       />
       <button type="submit">Login</button>
     </form>
   )
 }
+
+export default LoginForm
